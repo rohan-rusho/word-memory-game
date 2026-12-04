@@ -337,5 +337,3 @@ inputBox.addEventListener('keypress', (e) => {
     }
 });
 
-  git config--global user.email "rohan"
-  git config--global user.name "Your Name"
